@@ -467,6 +467,7 @@
 - [Kiwi News](https://news.kiwistand.com) - Open-source Hacker News-style link aggregator for crypto and Ethereum, where submissions and upvotes are signed messages synced peer-to-peer between nodes.
 - [Riftn](https://github.com/Riftn/riftn-web) - Social media protocol its users own, govern and build, with posts, video, live streams, communities, encrypted messages and a built-in wallet in one app.
 - [Wallet Watch CLI](https://github.com/devbox-zero-ops/wallet-watch-cli) - Zero-dependency Node.js CLI to monitor Ethereum, Base, Arbitrum, Polygon, BSC (ETH/ERC-20 USDC & USDT), and Solana wallet balances via public JSON-RPCs with webhook alerts. MIT.
+- [irs-1099da-8949-crypto-basis-cli](https://github.com/hanzili/irs-1099da-8949-crypto-basis-cli) - Zero-dependency Node.js CLI for 2025/2026 IRS Form 1099-DA and Form 8949 crypto cost basis reconciliation: Rev. Proc. 2024-28 per-wallet vs universal pooling, 6-way FIFO/HIFO/LIFO tax delta, staking Schedule 1 income, Boxes G–L phantom zero-basis trap audit, and TXF-ready CSV export. MIT.
 
 ## Tutorial
 
