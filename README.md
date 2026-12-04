@@ -306,6 +306,7 @@
 ### Datasets
 
 - [Codex](https://www.codex.io) - Blockchain data API for accessing on-chain data across multiple networks.
+- [CoinPaprika](https://docs.coinpaprika.com/) - Crypto market data API for 12,000+ coins and 350+ exchanges: prices, tickers, markets and OHLCV history, plus a hosted MCP server.
 - [Indexed.xyz](https://indexed.xyz) - Raw and decoded logs, transactions, and blocks for many EVM chains.
 - [Ormi Labs](https://ormilabs.com) - Ormi's 0xgraph is a next-gen subgraph indexing platform delivering 5× faster syncs, real-time queries with sub-second latency, zero throttling, and built-in support for chain re-orgs across 70+ chains.
 
