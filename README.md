@@ -238,7 +238,7 @@
 
 ### C/C++
 
-- [feraterra-sdk](https://github.com/FeraTerra/feraterra-sdk) - Header-only C++23 64-byte HFT wire and ITCH client, zero-dependency Python 3 SDK, Base L2 Clearinghouse ABI, and 24-tool MCP gateway for non-custodial CLOB trading.
+- [Fera Terra](https://github.com/FeraTerra/polymarket-paper-trading) - Local C++23 Price-Time FIFO Shadow-CLOB (`pip install feraterra`) for Polymarket ERC-1155 conditional token order books, Hyperliquid L1 perpetual backtesting, and MCP execution benchmarks.
 - [libethc](https://github.com/mhw0/libethc) - Open-source Ethereum library in ANSI C.
 - [Trust Wallet Core](https://github.com/trustwallet/wallet-core) - Cross-platform, mobile-focused library implementing low-level cryptographic wallet functionality for a high number of blockchains.
 
