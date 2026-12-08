@@ -255,6 +255,7 @@
 
 ### Python
 
+- [hyperliquid-whale-radar-cli](https://github.com/pjrpjr/hyperliquid-whale-radar-cli) - Zero-dependency Python CLI (runnable via uvx/npx) for tracking live Hyperliquid Mainnet top-PnL whales, open perp positions, and mirror sizing.
 - [py-evm](https://github.com/ethereum/py-evm) - Ethereum protocol implementation in Python.
 - [Vyper](https://github.com/vyperlang/vyper) - Contract-oriented, pythonic programming language that targets EVM.
 - [web3.py](https://github.com/ethereum/web3.py) - Python interface for interacting with the Ethereum blockchain and ecosystem.
