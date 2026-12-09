@@ -387,6 +387,7 @@
 - [Acurast Deploy Agent](https://docs.acurast.com/developers/tools/deploy-agent/) - HTTP API that deploys jobs or an SSH-reachable VPS on Acurast's phone-based compute network for a USDC payment on Base via x402, built for AI agents and backends without ACU accounts.
 - [Agent Payment Node](https://github.com/nuanu-ai/agent-payment-node) - Local CLI and stdio MCP payment runtime for AI agents on macOS, including x402 offer inspection and owner-controlled purchase preparation.
 - [VektorScan MCP](https://github.com/macmac08082002/vektorscan-mcp) - Multi-chain token security audit and honeypot detection MCP server (Solana, Base, Ethereum) backed by a live HTTP 402 (x402 v2) USDC API.
+- [OLEG x402 Verification & Audit MCP](https://x402.fored.id/mcp) - Hosted Streamable HTTP MCP server (479 tools) and 242 pay-per-call HTTP 402 (x402 v2) Base USDC endpoints for DevSecOps, smart-contract, and compliance audits, plus [express audit](https://fored.id/audit).
 
 ## AI & LLM & MCP
 
