@@ -466,6 +466,7 @@
 - [provably-fair-verifier](https://github.com/cryptoplayguide/provably-fair-verifier) - Open-source browser verifier that recomputes HMAC-SHA256 seed outcomes for Dice, Limbo, Crash, Mines and Plinko provably fair games.
 - [Kiwi News](https://news.kiwistand.com) - Open-source Hacker News-style link aggregator for crypto and Ethereum, where submissions and upvotes are signed messages synced peer-to-peer between nodes.
 - [Riftn](https://github.com/Riftn/riftn-web) - Social media protocol its users own, govern and build, with posts, video, live streams, communities, encrypted messages and a built-in wallet in one app.
+- [Verora Contracts](https://github.com/pzzaworks/verora-contracts) - Foundry contracts for the Verora AI oracle network: agent registry, query escrow and settlement, ETH staking, payment splitting and reputation. Deployed on Ethereum Sepolia testnet only and unaudited.
 - [Wallet Watch CLI](https://github.com/devbox-zero-ops/wallet-watch-cli) - Zero-dependency Node.js CLI to monitor Ethereum, Base, Arbitrum, Polygon, BSC (ETH/ERC-20 USDC & USDT), and Solana wallet balances via public JSON-RPCs with webhook alerts. MIT.
 
 ## Tutorial
