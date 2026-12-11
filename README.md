@@ -467,6 +467,7 @@
 - [Kiwi News](https://news.kiwistand.com) - Open-source Hacker News-style link aggregator for crypto and Ethereum, where submissions and upvotes are signed messages synced peer-to-peer between nodes.
 - [Riftn](https://github.com/Riftn/riftn-web) - Social media protocol its users own, govern and build, with posts, video, live streams, communities, encrypted messages and a built-in wallet in one app.
 - [Wallet Watch CLI](https://github.com/devbox-zero-ops/wallet-watch-cli) - Zero-dependency Node.js CLI to monitor Ethereum, Base, Arbitrum, Polygon, BSC (ETH/ERC-20 USDC & USDT), and Solana wallet balances via public JSON-RPCs with webhook alerts. MIT.
+- [oksolc](https://github.com/okcontract/oksolc) - Faster Solidity compiler written in Zig that reduces compilation time 10 to 50x and targets byte-for-byte compatibility with solc.
 
 ## Tutorial
 
