@@ -420,6 +420,7 @@
 - [XRPL.to MCP](https://xrpl.to/mcp) - Hosted MCP server for XRP Ledger data: token prices, holders, DEX and AMM trades, NFTs, accounts and scam checks. API key required.
 - [LogoAPI.sh](https://logoapi.sh/docs/mcp) - Hosted no-key MCP server for company logos by domain, plus a free URL API for crypto coin and exchange logos by symbol as SVG or PNG.
 - [Nansen](https://docs.nansen.ai/mcp/overview) - Onchain analytics for AI agents through a hosted MCP server with read-only data tools, a REST API with x402 pay-per-call, and a CLI with agent skills.
+- [OursMeme](https://ours.meme/en/agent) - Permissionless perpetual DEX and token launchpad on BNB Chain with 0-Fee Mode and 0.02% balance-incentivized Low-Fee Mode across BTC, ETH, and 24/7 Gold perps. Ships a hosted no-key 48-tool remote MCP server and a 50-tool Binance Agentic Wallet MCP endpoint for market queries, LP analytics, unsigned transaction building, and spend-limited non-withdrawable agent trading.
 
 ## Gas Tracker & Optimization
 
