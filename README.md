@@ -574,7 +574,7 @@
 - [Dwellir](https://www.dwellir.com) - Blockchain RPC and node provider for 150+ networks, with archive, trace and debug APIs on many EVM chains. Free plan with 20 RPS and 100,000 responses per day, and 1 response counts as 1 API credit.
 - [NodeFlare](https://nodeflare.app) - EVM JSON-RPC on 17 chains from the provider's own bare-metal nodes, with a keyless public endpoint per chain, a free API key with 3M compute units per month, and compute-unit pricing.
 - [Thyme Gate](https://gate.thymelabs.io) - Keyless public JSON-RPC for Ethereum, Sepolia, Polygon PoS, Polygon Amoy, OP Mainnet and Unichain Sepolia, served from Thyme Labs' own archive nodes. 22 requests/s per IP; client IPs are never logged.
-- [Cripay](https://cripay.app) - Non-custodial crypto payment gateway: USDT and USDC on Ethereum, Arbitrum, Optimism, Polygon, BNB Chain and Solana, USDT on Tron, USDC on Base, and BTC, via QR code, payment link, embeddable checkout or REST API, settled straight to the merchant's wallet.
+- [Cripay](https://cripay.app) - Crypto payment gateway: USDT and USDC on Ethereum, Arbitrum, Optimism, Polygon, BNB Chain and Solana, USDT on Tron, USDC on Base, and BTC, via QR code, payment link, embeddable checkout or REST API, paid straight to the merchant's own wallet.
 
 ## Other
 
