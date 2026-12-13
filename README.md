@@ -238,7 +238,7 @@
 
 ### C/C++
 
-- [Fera Terra](https://github.com/FeraTerra/polymarket-paper-trading) - Local C++23 Price-Time FIFO Shadow-CLOB (`pip install feraterra`) for Polymarket ERC-1155 conditional token order books, Hyperliquid L1 perpetual backtesting, and MCP execution benchmarks.
+- [Fera Terra](https://github.com/FeraTerra/mcp-server-feraterra) - Prebuilt C++23 Price-Time FIFO Shadow-CLOB, Polymarket ERC-1155 and Hyperliquid whale copy-alpha simulator, `0x` wallet execution auditor, and 19-tool MCP server (`pip install feraterra`).
 - [libethc](https://github.com/mhw0/libethc) - Open-source Ethereum library in ANSI C.
 - [Trust Wallet Core](https://github.com/trustwallet/wallet-core) - Cross-platform, mobile-focused library implementing low-level cryptographic wallet functionality for a high number of blockchains.
 
