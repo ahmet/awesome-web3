@@ -496,6 +496,7 @@
 - [Solidity by example](https://solidity-by-example.org) - Introduction to Solidity with simple examples.
 - [Alchemy University](https://university.alchemy.com/) - Alchemy University is the ultimate ecosystem for learning how to build and interact with web3.
 - [Developer DAO Academy](https://academy.developerdao.com/) - Developer DAO Academy is open-source education platform created by the Developer DAO.
+- [Ethereum Origin](https://cryptobanking.pro/ethereum-origin.html) - Independent tutorial on Ethereum's origins, from the 2013 whitepaper and 2014 crowdsale to the 2015 mainnet launch.
 - [Metaschool](https://metaschool.so/) - Metaschool is free and trusted resource to become a Web3 Developer by building & shipping dApps.
 - [SimpleHash](https://docs.simplehash.com/reference) - Tutorials for retrieving NFT metadata, media, sales and collection info from multiple chains.
 - [Vyper](https://learn.vyperlang.org/#/) - Learn Vyper by building a Pokémon Game.
