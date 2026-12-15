@@ -355,6 +355,7 @@
 - [Adelaide](https://github.com/sec-bit/adelaide) - The SECBIT static analysis extension to Solidity compiler.
 - [solc-verify](https://github.com/SRI-CSL/solidity/) - A modular verifier for Solidity smart contracts.
 - [Solidity security blog](https://github.com/sigp/solidity-security-blog) - Comprehensive list of known attack vectors and common anti-patterns.
+- [web3-legal-redflag-checker](https://github.com/trantai2911-ai/web3-legal-redflag-checker) - Zero-dependency CLI to scan dApp Terms, token docs, KOL briefs, and DAO grants for 12 Web3 legal compliance red flags before launch.
 - [EVMole](https://github.com/cdump/evmole) - Extracts function selectors from EVM bytecode, even for unverified contracts.
 - [FreezeRadar](https://freezeradar.com/) - Free USDT/USDC/PAXG wallet blacklist and sanctions checker: screen any address for issuer freezes, sanctions exposure and live freeze/release activity.
 - [Web3 Antivirus](https://web3antivirus.io) - Browser extension simulating transactions and reporting risks for user-side defense.
