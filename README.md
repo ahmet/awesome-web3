@@ -577,6 +577,7 @@
 
 ## Other
 
+- [AutoCat](https://autocatsol.com/) - Free Solana AI analytics desk with a whale cluster bubble map, bundle and wallet X-Ray, sniper/dev-exit tracking, and a strategy backtester; no wallet connect or sign-up.
 - [ChainJobs](https://chainjobs.io) - Live crypto, web3 & blockchain jobs read daily from companies' own careers pages (plus human-reviewed free employer posts), employer-published salary data, free JSON API.
 - [CryptoJobsHub](https://cryptojobshub.io/) - Find remote and on-site developer, design, and marketing opportunities in Web3.
 - [Chainlist](https://chainlist.org) - List of EVM networks, Chain IDs and Network IDs.
