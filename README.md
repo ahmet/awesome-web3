@@ -554,6 +554,7 @@
 - [QuickNode](https://www.quicknode.com)
 - [SolidRPC](https://solidrpc.io) - Managed EVM JSON-RPC with keyless access on selected networks and authenticated endpoints for historical state reads.
 - [Thirdweb](https://thirdweb.com)
+- [Willow](https://willow.tech) - Verifiable RPC for Ethereum and its L2s that verifies every block before serving it, with proofs of transactions, receipts and logs that apps can verify against Ethereum.
 - [Kriptonio](https://kriptonio.com)
 - [Chainstack](https://chainstack.com/)
 - [GetBlock](https://getblock.io/)
