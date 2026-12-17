@@ -391,6 +391,7 @@
 ## AI & LLM & MCP
 
 - [0xArchive](https://docs.0xarchive.io/mcp-server) - Hosted read-only current and historical market data for Hyperliquid and Lighter.
+- [Bitpont MCP](https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/) - Hosted MCP server for discovering DeFi markets, comparing swap and bridge quotes, and preparing transactions for wallet approval.
 - [Bluwhale](https://www.bluwhale.com/developers) - Web3 intelligence layer for applications and AI agents, with documentation on knowledge graphs and user embeddings.
 - [ARKOSCOPE Verified Sources](https://github.com/arkoscope/awesome-crypto-verified-sources) - Dated crypto source registry with JSON, five-language pages and a local read-only MCP server.
 - [dRPC Agent Skills](https://github.com/drpcorg/drpc-agent-skills) - Read-only on-chain data for AI agents via DRPC's node network. Covers all major EVM networks and Solana. Free API key at drpc.org.
