@@ -387,6 +387,7 @@
 - [Acurast Deploy Agent](https://docs.acurast.com/developers/tools/deploy-agent/) - HTTP API that deploys jobs or an SSH-reachable VPS on Acurast's phone-based compute network for a USDC payment on Base via x402, built for AI agents and backends without ACU accounts.
 - [Agent Payment Node](https://github.com/nuanu-ai/agent-payment-node) - Local CLI and stdio MCP payment runtime for AI agents on macOS, including x402 offer inspection and owner-controlled purchase preparation.
 - [VektorScan MCP](https://github.com/macmac08082002/vektorscan-mcp) - Multi-chain token security audit and honeypot detection MCP server (Solana, Base, Ethereum) backed by a live HTTP 402 (x402 v2) USDC API.
+- [Viper402](https://github.com/viper402dev/viper402) - Pay-per-call pre-trade safety API for autonomous Solana and Base trading agents: token preflight with SAFE/CAUTION/BLOCK verdicts, batch preflight, holder-risk checks, pre-sign transaction simulation, and a safe-swap builder that refuses BLOCK verdicts. Paid in USDC over x402 on Solana or Base, with an opt-in free tier, a stdio MCP server (`viper402-mcp`) and a hosted MCP endpoint.
 
 ## AI & LLM & MCP
 
