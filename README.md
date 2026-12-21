@@ -309,6 +309,7 @@
 - [Slippy](https://github.com/slippy-lint/slippy) - Simple and powerful linter for Solidity.
 - [Slither](https://github.com/crytic/slither) - Solidity static analysis framework, a suite of vulnerability detectors, prints visual information about contract details etc.
 - [solhint](https://github.com/protofire/solhint) - Solidity linter providing Security and Style Guide validations.
+- [TxGuard](https://github.com/idioma/txguard) - Open-source pre-sign transaction simulation, same-block token honeypot/sell-tax testing, and EIP-712/ERC-4337/EIP-7702 drainer firewall for autonomous Web3 agents across 6 EVM chains + Solana (HTTP, MCP, A2A).
 
 ### Database
 
