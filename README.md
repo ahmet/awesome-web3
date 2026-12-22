@@ -467,6 +467,7 @@
 - [Kiwi News](https://news.kiwistand.com) - Open-source Hacker News-style link aggregator for crypto and Ethereum, where submissions and upvotes are signed messages synced peer-to-peer between nodes.
 - [Riftn](https://github.com/Riftn/riftn-web) - Social media protocol its users own, govern and build, with posts, video, live streams, communities, encrypted messages and a built-in wallet in one app.
 - [Wallet Watch CLI](https://github.com/devbox-zero-ops/wallet-watch-cli) - Zero-dependency Node.js CLI to monitor Ethereum, Base, Arbitrum, Polygon, BSC (ETH/ERC-20 USDC & USDT), and Solana wallet balances via public JSON-RPCs with webhook alerts. MIT.
+- [SolWhale Watch](https://github.com/solwhalelabs/solwhale-watch) - Open-source, read-only Python scanner that samples recent finalized Solana blocks for large SOL and SPL-token transfers (MIT, MVP v0.1).
 
 ## Tutorial
 
