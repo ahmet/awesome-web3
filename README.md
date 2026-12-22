@@ -422,7 +422,6 @@
 - [Nansen](https://docs.nansen.ai/mcp/overview) - Onchain analytics for AI agents through a hosted MCP server with read-only data tools, a REST API with x402 pay-per-call, and a CLI with agent skills.
 - [ReserveWatch](https://thereservewatch.com/developers) - Hosted no-key MCP server and JSON API for commodity tokens (gold, silver and others) on XRPL, Solana, Stellar and Ethereum: supply, holders, liquidity, issuer controls and issuers' published reserve reports, per ledger. Not an audit.
 
-
 ## Gas Tracker & Optimization
 
 - [ETH Gas Tracker](https://www.ethgastracker.com/) - Monitor and track Ethereum and L2 gas prices to reduce transaction fees, save money and take control of your blockchain experience
