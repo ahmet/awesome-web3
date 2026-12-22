@@ -323,6 +323,7 @@
 - [1000x Leverage](https://1000xleverage.com/) - Evidence-graded dataset of crypto perpetual venues listing 500x–1001x maximum leverage, with chain, model, live status and a per-row check date. Free JSON and CSV.
 - [Agent Wallet Index](https://agentwalletindex.fyi) - Directory of agent wallets and payment rails with source-linked facts on custody, fees, protocols and spend controls. Free JSON API and MCP endpoint, no key needed.
 - [AtlasYield](https://atlasyield.club) - Independent rating and allocation layer for on-chain yield — scores every DeFi vault 0-100 across 16 factors.
+- [Bloopa](https://bloopa.net) - Free live bubble chart of the top 1,000 coins with token unlocks and staking comparison.
 - [Codex](https://www.codex.io) - Blockchain data API for accessing on-chain data across multiple networks.
 - [Envio](https://envio.dev) - Blockchain indexing and data platform. HyperIndex turns onchain events into a GraphQL API, and HyperSync serves filtered blocks, transactions and logs as an alternative to JSON-RPC.
 - [HEY Research Lab](https://heyresearch.xyz/data) - Open dataset (CC BY 4.0) and free API of who is building on Robinhood Chain: projects, ships (releases, code, contract deployments) and changes, each with its public source.
