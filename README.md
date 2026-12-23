@@ -306,6 +306,7 @@
 
 ### Code Quality
 
+- [agave5-preflight](https://github.com/QuiXilver777/agave5-preflight) - Zero-dependency CLI and GitHub Action that scans TypeScript, Rust, Python, raw JSON-RPC and validator scripts for Solana RPC methods, CLI commands and validator flags removed in Agave v5.0.
 - [Slippy](https://github.com/slippy-lint/slippy) - Simple and powerful linter for Solidity.
 - [Slither](https://github.com/crytic/slither) - Solidity static analysis framework, a suite of vulnerability detectors, prints visual information about contract details etc.
 - [solhint](https://github.com/protofire/solhint) - Solidity linter providing Security and Style Guide validations.
