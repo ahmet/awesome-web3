@@ -420,6 +420,7 @@
 - [XRPL.to MCP](https://xrpl.to/mcp) - Hosted MCP server for XRP Ledger data: token prices, holders, DEX and AMM trades, NFTs, accounts and scam checks. API key required.
 - [LogoAPI.sh](https://logoapi.sh/docs/mcp) - Hosted no-key MCP server for company logos by domain, plus a free URL API for crypto coin and exchange logos by symbol as SVG or PNG.
 - [Nansen](https://docs.nansen.ai/mcp/overview) - Onchain analytics for AI agents through a hosted MCP server with read-only data tools, a REST API with x402 pay-per-call, and a CLI with agent skills.
+- [Blockchain Address Research MCP](https://github.com/siopenany/just-mcps/tree/main/packages/blockchain-address-research-mcp) - Open-source local MCP server that lets AI agents read blockchain address details, transaction lists and token balances.
 
 ## Gas Tracker & Optimization
 
