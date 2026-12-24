@@ -418,6 +418,7 @@
 - [SoChain](https://sochain.com/docs) - Hosted MCP server and REST API for Bitcoin, Litecoin, Dogecoin and Zcash: address balances and history, transactions, blocks and mempool fees, so agents can answer questions about non-EVM chains. Lookups work without an API key.
 - [AI Crypto Tools](https://github.com/HoardAds/awesome-ai-crypto-tools) - Curated list of AI and crypto tools — AI agents, coding, video, trading and Web3 infrastructure, updated daily.
 - [XRPL.to MCP](https://xrpl.to/mcp) - Hosted MCP server for XRP Ledger data: token prices, holders, DEX and AMM trades, NFTs, accounts and scam checks. API key required.
+- [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) - Hosted keyless docs MCP (`https://imbawallet.com/mcp/docs`) and Ed25519 spend MCP/REST API enabling Web3 AI agents to issue virtual Visa/Mastercard cards (Apple Pay/Google Pay), travel eSIMs (150+ countries), and ~20,000 digital gift cards funded with USDT.
 - [LogoAPI.sh](https://logoapi.sh/docs/mcp) - Hosted no-key MCP server for company logos by domain, plus a free URL API for crypto coin and exchange logos by symbol as SVG or PNG.
 - [Nansen](https://docs.nansen.ai/mcp/overview) - Onchain analytics for AI agents through a hosted MCP server with read-only data tools, a REST API with x402 pay-per-call, and a CLI with agent skills.
 
