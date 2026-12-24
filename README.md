@@ -292,6 +292,7 @@
 - [nexth](https://github.com/wslyvh/nexth) - Next.js + Ethereum starter kit to quickly ship Web3 Apps.
 - [dapp-starter-template](https://github.com/jellydn/dapp-starter) - Opinionated Dapp Starter Template.
 - [NextJs Web3 Template](https://github.com/abaker42/crypto-shelfy-template) - NextJS Typescript template with wallet integration + token gated pages.
+- - [stablecoin-webhook-idempotency-starter](https://github.com/fonecc/stablecoin-webhook-idempotency-starter) - Node.js + MySQL starter for HMAC-SHA256 USDC webhook verification and idempotent order fulfillment on EVM chains.
 
 ### Testing
 
