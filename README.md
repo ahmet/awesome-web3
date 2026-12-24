@@ -371,6 +371,7 @@
 - [Telegram Rug Checker](https://github.com/Balance0014/telegram-rug-checker) - Self-hosted Telegram bot on Cloudflare Workers that checks a Solana or EVM token for honeypot flags, taxes, owner powers, holder concentration and liquidity lock using GoPlus, RugCheck, honeypot.is and DexScreener, and can then watch it for pulled liquidity.
 - [Toll](https://t0ll.xyz) - Safety checks an AI agent calls before it buys, signs or pays on Robinhood Chain: rug, bundle, dev and LP checks, ALLOW/WARN/BLOCK for transactions, EIP-712 signatures and x402 payments, and ERC-8004 agent checks. Remote MCP server and REST API, free tier with no key.
 - [Pashov Audit Group Skills](https://github.com/pashov/skills) - Open-source agent skills for Solidity security: AI audit, pre-audit x-ray threat model, and Echidna/Medusa fuzz suite generation. MIT.
+- [sol-token-check](https://github.com/solwhalelabs/sol-token-check) - Read-only Python command-line tool and browser page that list a Solana token's mint and freeze authorities, Token-2022 extensions, metadata, top holders and age as facts and flags, with no verdict.
 
 ### x402 Payments Protocol
 
