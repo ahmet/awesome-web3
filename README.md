@@ -269,6 +269,7 @@
 
 - [evmone](https://github.com/ethereum/evmone) - C++ implementation of the Ethereum Virtual Machine (EVM), faster.
 - [SpacesVM](https://github.com/ava-labs/spacesvm) - SpacesVM enables authenticated, hierarchical storage of arbitrary keys/values using any EIP-712 compatible wallet.
+- [zig-evm](https://github.com/cryptuon/zig-evm) - Research prototype of an embeddable EVM in Zig exploring Block-STM parallel execution, with a C ABI and Python and Rust bindings.
 
 ### No Code
 
