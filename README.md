@@ -126,6 +126,7 @@
 ### DevOps
 
 - [Cannon](https://usecannon.com/) - Continuous configuration automation & development cli multi-tool. Like Terraform, Docker and NPM for Ethereum.
+- [Chainbench](https://github.com/chainstacklabs/chainbench) - Load testing and benchmarking tool for blockchain RPC nodes, built on Locust, with ready-made profiles for Ethereum, Solana and other EVM chains.
 - [OpenChainBench](https://openchainbench.com) - Independent open-source benchmarks for RPC providers, L2 finality, gas oracles, and archive coverage across 22 chains. Data ships under CC BY 4.0, harnesses in Go/Rust on GitHub.
 
 ### Hosting
