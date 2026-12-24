@@ -126,6 +126,7 @@
 ### DevOps
 
 - [Cannon](https://usecannon.com/) - Continuous configuration automation & development cli multi-tool. Like Terraform, Docker and NPM for Ethereum.
+- [Lasso RPC](https://github.com/jaxernst/lasso-rpc) - Self-hosted EVM JSON-RPC proxy that load-balances across your nodes and providers by live latency and health and fails over on timeouts, outages and 429s.
 - [OpenChainBench](https://openchainbench.com) - Independent open-source benchmarks for RPC providers, L2 finality, gas oracles, and archive coverage across 22 chains. Data ships under CC BY 4.0, harnesses in Go/Rust on GitHub.
 
 ### Hosting
