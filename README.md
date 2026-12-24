@@ -341,6 +341,7 @@
 
 ### Risk Management
 
+- [approval-watch](https://github.com/zxxsnfjenxd-glitch/approval-watch) - Self-hosted, watch-only monitor that alerts on new unlimited ERC-20 and NFT-wide approvals across EVM chains.
 - [Risky Contract Manager](https://de.fi/approved-contracts) - Tool to revoke approvals to smart contracts.
 - [CryptoFin Solidity Auditing Checklist](https://github.com/cryptofinlabs/audit-checklist) - A checklist of common findings, and issues to watch out for when auditing a contract for a mainnet launch.
 - [MythX](https://mythx.io/) - Security verification platform and tools ecosystem for Ethereum developers.
