@@ -417,6 +417,8 @@
 - [Chord](https://github.com/getchordlabs/chord) - Hosted no-key MCP server for DEX swap quotes and unsigned swap transactions on 7 EVM chains, plus token boards, candles, wallet PnL and smart money.
 - [SoChain](https://sochain.com/docs) - Hosted MCP server and REST API for Bitcoin, Litecoin, Dogecoin and Zcash: address balances and history, transactions, blocks and mempool fees, so agents can answer questions about non-EVM chains. Lookups work without an API key.
 - [AI Crypto Tools](https://github.com/HoardAds/awesome-ai-crypto-tools) - Curated list of AI and crypto tools — AI agents, coding, video, trading and Web3 infrastructure, updated daily.
+- [Ethereum AI](https://github.com/dore202eth/awesome-ethereum-ai) - Curated AI x Ethereum resources: EthBench leaderboard, benchmarks, EF AI work, zkAPI, ERC-8004 agents and MCP servers.
+
 - [XRPL.to MCP](https://xrpl.to/mcp) - Hosted MCP server for XRP Ledger data: token prices, holders, DEX and AMM trades, NFTs, accounts and scam checks. API key required.
 - [LogoAPI.sh](https://logoapi.sh/docs/mcp) - Hosted no-key MCP server for company logos by domain, plus a free URL API for crypto coin and exchange logos by symbol as SVG or PNG.
 - [Nansen](https://docs.nansen.ai/mcp/overview) - Onchain analytics for AI agents through a hosted MCP server with read-only data tools, a REST API with x402 pay-per-call, and a CLI with agent skills.
