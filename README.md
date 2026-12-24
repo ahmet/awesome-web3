@@ -390,6 +390,7 @@
 
 ## AI & LLM & MCP
 
+- [AssetFeed MCP](https://assetfeed.com/mcp?utm_source=ahmet-awesome-web3&utm_medium=listing) - Hosted MCP server with market data for crypto and stocks. Connects with OAuth or an API key.
 - [0xArchive](https://docs.0xarchive.io/mcp-server) - Hosted read-only current and historical market data for Hyperliquid and Lighter.
 - [Bluwhale](https://www.bluwhale.com/developers) - Web3 intelligence layer for applications and AI agents, with documentation on knowledge graphs and user embeddings.
 - [ARKOSCOPE Verified Sources](https://github.com/arkoscope/awesome-crypto-verified-sources) - Dated crypto source registry with JSON, five-language pages and a local read-only MCP server.
