@@ -390,6 +390,8 @@
 
 ## AI & LLM & MCP
 
+- [VeerSwap MCP Server](https://github.com/naonao7k7k-cloud/veerswap-mcp-server) - Read-only MCP server and multi-chain address/memo validator across 70+ networks ([docs](https://veerswap.com/guides/wrong-network)).
+
 - [0xArchive](https://docs.0xarchive.io/mcp-server) - Hosted read-only current and historical market data for Hyperliquid and Lighter.
 - [Bluwhale](https://www.bluwhale.com/developers) - Web3 intelligence layer for applications and AI agents, with documentation on knowledge graphs and user embeddings.
 - [ARKOSCOPE Verified Sources](https://github.com/arkoscope/awesome-crypto-verified-sources) - Dated crypto source registry with JSON, five-language pages and a local read-only MCP server.
