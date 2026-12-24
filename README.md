@@ -176,6 +176,7 @@
 - [Ophis](https://ophis.fi) - Intent-based DEX aggregator (a CoW Protocol fork) for gasless, MEV-protected swaps across 11 chains, with an MCP server and SDK for AI agents. ([GitHub](https://github.com/ophis-fi/ophis) · [Docs](https://docs.ophis.fi))
 - [Papaya](https://papaya.finance/technology/protocol) - Non-custodial protocol for recurring stablecoin payments: per-second streaming and periodic subscriptions. ([SDK](https://github.com/Papaya-Finance/sdk) · [Docs](https://docs.papaya.finance))
 - [SODAX](https://sodax.com) - Intent-based cross-network execution layer for swaps, bridging, lending and leverage yield across 20+ networks, with a REST API, TypeScript SDK and MCP server for AI agents. ([SDK](https://github.com/gosodax/sodax-sdks) · [Docs](https://docs.sodax.com))
+- [Trinity Cosmic Oracle](https://trinityoracle.dev) - Verifiable randomness for smart contracts on Base and Arbitrum One, locked to a future public drand round. $2.50 flat per draw in USDC or ETH, with Solidity starters and a read-only MCP server. ([GitHub](https://github.com/Trinity-Cosmic-Oracle/trinity-cosmic-oracle))
 
 ### JavaScript
 
