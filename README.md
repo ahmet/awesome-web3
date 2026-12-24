@@ -331,6 +331,7 @@
 - [nuthatch](https://nuthatch-indexer.com) - Self-hosted EVM indexer. One binary turns a contract address into local SQL over its event history, with an MCP endpoint. No subgraph, no Postgres.
 - [OpenChainBench](https://openchainbench.com) - Open, reproducible benchmarks for crypto infrastructure (aggregators, bridges, blockchains, perps) with live data, public methodology, and a JSON API. Data is CC-BY-4.0.
 - [Ormi Labs](https://ormilabs.com) - Ormi's 0xgraph is a next-gen subgraph indexing platform delivering 5× faster syncs, real-time queries with sub-second latency, zero throttling, and built-in support for chain re-orgs across 70+ chains.
+- [Stable or Gone](https://www.stableorgone.com/) - Source-backed historical registry of 146 stablecoins, tracking lifecycle changes, depegs, wind-downs and regulatory events.
 - [TokenSonar](https://tokensonar.com/data/) - Institutional adoption scores (0-100) for cryptocurrencies, built from spot-ETF assets, named institutional partners, news and on-chain real-world-asset value, with published methodology and a free JSON download.
 - [Crypto Vision](https://cryptocurrency.cv) - Free crypto news aggregator API with market context for Bitcoin, Ethereum, DeFi and Solana. JSON REST and RSS, no API key.
 - [PunkPrice](https://punkprice.com/data?utm_source=awesome-web3) - Daily CryptoPunks floor price since June 2017, replayed from the marketplace contract's on-chain events. Free CSV, JSON and API, CC BY 4.0.
