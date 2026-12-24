@@ -326,6 +326,7 @@
 - [Codex](https://www.codex.io) - Blockchain data API for accessing on-chain data across multiple networks.
 - [Envio](https://envio.dev) - Blockchain indexing and data platform. HyperIndex turns onchain events into a GraphQL API, and HyperSync serves filtered blocks, transactions and logs as an alternative to JSON-RPC.
 - [HEY Research Lab](https://heyresearch.xyz/data) - Open dataset (CC BY 4.0) and free API of who is building on Robinhood Chain: projects, ships (releases, code, contract deployments) and changes, each with its public source.
+- [Historical Exchange Index](https://hei.badjoke-lab.com/) - Registry of 1,075 crypto exchanges, active and gone, recording 1,171 lifecycle events with archived sources for closed, merged, acquired and rebranded exchanges.
 - [Hydromancer Reservoir](https://hydromancer.xyz/hyperliquid-historical-data) - Free archive of Hyperliquid exchange data on AWS S3 (requester pays): fills across perps, spot and HIP-3 markets, 1-second candles, daily position snapshots and 1-minute L2 order book snapshots, stored as Parquet.
 - [Indexed.xyz](https://indexed.xyz) - Raw and decoded logs, transactions, and blocks for many EVM chains.
 - [nuthatch](https://nuthatch-indexer.com) - Self-hosted EVM indexer. One binary turns a contract address into local SQL over its event history, with an MCP endpoint. No subgraph, no Postgres.
