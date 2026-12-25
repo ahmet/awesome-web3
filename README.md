@@ -390,6 +390,7 @@
 
 ## AI & LLM & MCP
 
+- [Vesper by SypherScore MCP](https://github.com/sdsaw3/perp-dex-analytics-toolkit) - Read-only Streamable HTTP MCP server (https://sypherscore.com/mcp, 9 tools, no auth) and zero-dependency Python CLI for 29-venue perpetual DEX funding rates, 23 24/7 stock/index/metal perp markets, and execution CPM benchmarks.
 - [0xArchive](https://docs.0xarchive.io/mcp-server) - Hosted read-only current and historical market data for Hyperliquid and Lighter.
 - [Bluwhale](https://www.bluwhale.com/developers) - Web3 intelligence layer for applications and AI agents, with documentation on knowledge graphs and user embeddings.
 - [ARKOSCOPE Verified Sources](https://github.com/arkoscope/awesome-crypto-verified-sources) - Dated crypto source registry with JSON, five-language pages and a local read-only MCP server.
