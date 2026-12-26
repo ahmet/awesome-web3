@@ -303,6 +303,7 @@
 - [solidity-coverage](https://github.com/sc-forks/solidity-coverage) - Code coverage for Solidity smart-contracts.
 - [Waffle](https://github.com/EthWorks/Waffle) - Library for writing and testing smart contracts.
 - [prb-test](https://github.com/PaulRBerg/prb-test) - Modern collection of testing assertions and logging utilities for Solidity.
+- [rpc-wss-latency-bench](https://github.com/FRBLabs/rpc-wss-latency-bench) - Zero-dependency MIT-licensed Node.js CLI for reproducible EVM HTTP/WSS RPC and Solana Jito cold vs. reused socket latency benchmarks.
 
 ### Code Quality
 
