@@ -391,6 +391,7 @@
 ## AI & LLM & MCP
 
 - [0xArchive](https://docs.0xarchive.io/mcp-server) - Hosted read-only current and historical market data for Hyperliquid and Lighter.
+- [AgentRoute](https://github.com/adityawirawan002/agentroute) - Zero-API-key multi-chain DEX swap quote, 59-chain bridge comparison, and unsigned transaction builder API + MIT MCP server across Base, Arbitrum, Ethereum, Optimism, Polygon, BNB, and Solana.
 - [Bluwhale](https://www.bluwhale.com/developers) - Web3 intelligence layer for applications and AI agents, with documentation on knowledge graphs and user embeddings.
 - [ARKOSCOPE Verified Sources](https://github.com/arkoscope/awesome-crypto-verified-sources) - Dated crypto source registry with JSON, five-language pages and a local read-only MCP server.
 - [dRPC Agent Skills](https://github.com/drpcorg/drpc-agent-skills) - Read-only on-chain data for AI agents via DRPC's node network. Covers all major EVM networks and Solana. Free API key at drpc.org.
