@@ -580,6 +580,7 @@
 - [ChainJobs](https://chainjobs.io) - Live crypto, web3 & blockchain jobs read daily from companies' own careers pages (plus human-reviewed free employer posts), employer-published salary data, free JSON API.
 - [CryptoJobsHub](https://cryptojobshub.io/) - Find remote and on-site developer, design, and marketing opportunities in Web3.
 - [Chainlist](https://chainlist.org) - List of EVM networks, Chain IDs and Network IDs.
+- [Crypto Bubbles](https://cryptobubbles.org/) - Free live bubble chart of 1,200 coins on one screen: bubble size by market cap, volume or rank, colour by price change; no sign-up, no ads, 64 languages.
 - [Crypto Payroll](https://www.request.finance/payroll) - Automate and simplify payroll operations in crypto.
 - [Dapping](https://dapp.ing) - Verified professional graph for builders in crypto and AI: company-confirmed roles and organizer-issued hackathon and grant results, plus jobs, grants, bounties and hackathons in one place.
 - [Fiat-to-Stablecoin Payout Audit](https://livastic-vm5-primary-20260911.github.io/vm5-delivery-lab/fiat-stablecoin-audit/) - Free, browser-local CSV exception checker for fiat-funded USDC/USDT contractor payouts; matches batch, invoice and operator-reported payout rows, flags missing references and FX evidence gaps, and offers invented examples plus an offline Node.js CLI. It does not verify bank or onchain settlement.
