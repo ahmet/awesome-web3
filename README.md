@@ -259,6 +259,7 @@
 - [Vyper](https://github.com/vyperlang/vyper) - Contract-oriented, pythonic programming language that targets EVM.
 - [web3.py](https://github.com/ethereum/web3.py) - Python interface for interacting with the Ethereum blockchain and ecosystem.
 - [dexscraper](https://github.com/vincentkoc/dexscraper) - Python SDK and CLI for extracting real-time DexScreener market data over WebSocket and API.
+- [polyedge-audit](https://github.com/tibo-official/polyedge-audit) - Zero-dependency Python CLI for auditing Polymarket Data API v2 wallet cash-flow conservation, directional copy-eligibility, and live CLOB orderbook VWAP slippage plus taker fees.
 - [py-ethclient](https://github.com/tokamak-network/py-ethclient) - Python Ethereum L1 execution client built from scratch — EVM, RLPx, eth/68, snap/1, full & snap sync, Engine API, and JSON-RPC.
 
 ### Dart
