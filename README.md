@@ -426,6 +426,7 @@
 - [ETH Gas Tracker](https://www.ethgastracker.com/) - Monitor and track Ethereum and L2 gas prices to reduce transaction fees, save money and take control of your blockchain experience
 - [GetTronEnergy](https://gettronenergy.com/) - TRON energy rental that cuts USDT (TRC20) transfer fees by about 40% versus burning TRX, with live network fee data and free calculators.
 - [BaseFee](https://manidots.github.io/base-fee-optimizer/) - Real-time Base L2 gas tracker and fee savings calculator comparing live transaction costs against Ethereum Mainnet across transfers, DEX swaps, and smart contracts.
+- [Tronergy](https://tronergy.io/) - TRON energy rental for USDT (TRC20) transfers through a website or an API, with a live price, price history and a free fee calculator.
 
 ## Open Source Project
 
