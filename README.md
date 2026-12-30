@@ -550,6 +550,7 @@
 
 - [Alchemy](https://www.alchemy.com)
 - [Infura](https://infura.io)
+- [XRPC](https://xrpc.sh) - Zero-KYC bare-metal multi-chain RPC (15 chains incl. ETH Archive, Base, Arbitrum, Solana, Bitcoin, Monero) & 21-tool MCP server (`https://xrpc.sh/mcp`) with autonomous x402 (Base USDC) & Lightning L402 billing.
 - [Moralis](https://moralis.io)
 - [QuickNode](https://www.quicknode.com)
 - [SolidRPC](https://solidrpc.io) - Managed EVM JSON-RPC with keyless access on selected networks and authenticated endpoints for historical state reads.
