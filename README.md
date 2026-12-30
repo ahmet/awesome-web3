@@ -306,6 +306,7 @@
 
 ### Code Quality
 
+- [7702Shield Lite](https://github.com/QuiXilver777/7702shield-lite) - Zero-dependency CLI and GitHub Action that scans Solidity, TypeScript, JavaScript, Python and config files for EIP-7702 delegation, EIP-5792 batching, Base USDC vs bridged USDbC and payment replay-lock issues.
 - [Slippy](https://github.com/slippy-lint/slippy) - Simple and powerful linter for Solidity.
 - [Slither](https://github.com/crytic/slither) - Solidity static analysis framework, a suite of vulnerability detectors, prints visual information about contract details etc.
 - [solhint](https://github.com/protofire/solhint) - Solidity linter providing Security and Style Guide validations.
