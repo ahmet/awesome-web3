@@ -184,6 +184,7 @@
 - [avalanchejs](https://github.com/ava-labs/avalanchejs) - JavaScript Library for interfacing with the Avalanche Platform.
 - [Avalanche Wallet SDK](https://github.com/ava-labs/avalanche-wallet-sdk) - Typescript library to create and manage wallets on the Avalanche network.
 - [BitcoinJS](https://github.com/bitcoinjs/bitcoinjs-lib) - Bitcoin library for node.js and browsers.
+- [CryptoPay Button](https://github.com/cryptobankingpro/cryptopay-button) - MIT-licensed JavaScript payment button that creates an EIP-681 request for ETH sent directly to a recipient address, without custody or payment confirmation.
 - [dapparatus](https://github.com/austintgriffith/dapparatus) - Reusable dApp components in React.
 - [ethers.js](https://github.com/ethers-io/ethers.js/) - Complete Ethereum wallet implementation and utilities in JavaScript (and TypeScript).
 - [Formo SDK](https://github.com/getformo/sdk) - Analytics and attribution SDK for onchain apps.
