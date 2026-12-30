@@ -419,6 +419,7 @@
 - [AI Crypto Tools](https://github.com/HoardAds/awesome-ai-crypto-tools) - Curated list of AI and crypto tools — AI agents, coding, video, trading and Web3 infrastructure, updated daily.
 - [XRPL.to MCP](https://xrpl.to/mcp) - Hosted MCP server for XRP Ledger data: token prices, holders, DEX and AMM trades, NFTs, accounts and scam checks. API key required.
 - [LogoAPI.sh](https://logoapi.sh/docs/mcp) - Hosted no-key MCP server for company logos by domain, plus a free URL API for crypto coin and exchange logos by symbol as SVG or PNG.
+- [MarsEdge MCP](https://github.com/akgod/marsedge-mcp) - Read-only zero-auth Streamable HTTP and stdio MCP server (https://marsedge.vip/mcp, MIT) for 1-second perpetual futures spread arbitrage, 13-venue bilateral funding-carry APR, 24/7 tokenized US stock/gold perps (Hyperliquid, Lighter, Binance, Bybit, OKX), and 4-leg net PnL simulation.
 - [Nansen](https://docs.nansen.ai/mcp/overview) - Onchain analytics for AI agents through a hosted MCP server with read-only data tools, a REST API with x402 pay-per-call, and a CLI with agent skills.
 
 ## Gas Tracker & Optimization
