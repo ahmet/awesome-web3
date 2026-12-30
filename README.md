@@ -110,6 +110,7 @@
 ### Development Environment
 
 - [Brownie](https://github.com/eth-brownie/brownie) - Python-based development and testing framework for smart contracts targeting the Ethereum Virtual Machine.
+- [Buidl Now](https://github.com/pzzaworks/buidl-now) - Browser-based developer tools, including Ethereum ABI encoding and decoding, transaction decoding, ENS resolution, gas estimation, signature verification, EIP-712 hashing and CREATE2 address prediction.
 - [Coddy Solidity Playground](https://coddy.tech/playground/solidity) - Write, compile and run Solidity contracts in the browser, with no wallet or testnet.
 - [Ethereum Code Viewer](https://github.com/dethcrypto/ethereum-code-viewer) - View source of deployed Ethereum smart contracts in VS Code.
 - [Hardhat](https://hardhat.org/) - Development environment to compile, deploy, test, and debug your Ethereum software.
