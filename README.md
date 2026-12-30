@@ -508,6 +508,7 @@
 - [RedDuck Academy](https://academy.redduck.io/) - Solidity lessons with runnable examples, based on RedDuck's internal developer onboarding curriculum.
 - [Web3 Event Analytics](https://formo.so/blog/web3-event-analytics-the-complete-guide-to-analytics-attribution-for-web3) - How to combine onchain and offchain data tracking to measure user behavior across dApps and connect campaigns to blockchain transactions.
 - [What is Web3 Attribution](https://formo.so/blog/web3-attribution-onchain-attribution-system) - How to track user journeys from initial discovery through onchain conversion by connecting wallet addresses to marketing touchpoints.
+- [Kovexi](https://kovexi.xyz) - Free, open-source interactive Solidity 0.8.28 & Cancun EVM academy with in-browser compilation, EVM-graded builds, and DeFi protocol X-Rays. ([source](https://github.com/markeyev/kovexi))
 
 ## YouTube Channel
 
