@@ -437,6 +437,7 @@
 - [Rabby](https://github.com/RabbyHub/Rabby) - Browser extension crypto wallet for the DeFi ecosystem that works multi-chain.
 - [Rainbow](https://github.com/rainbow-me/rainbow) - Open source Ethereum wallet.
 - [Remix](https://github.com/ethereum/remix-project) - Browser-based compiler and IDE that enables users to build Ethereum contracts with Solidity language and to debug transactions.
+- [stablecoin-reconcile](https://github.com/rogzd7dev/stablecoin-reconcile) - Read-only Python CLI that reconciles stablecoin orders against on-chain transfers using exact arithmetic and renders invoices.
 - [UniSwap](https://github.com/Uniswap) - Decentralized trading protocol on Ethereum.
 - [Chainlink](https://github.com/smartcontractkit/chainlink) - Chainlink enhances the possibilities of smart contracts by allowing them to access real-world data.
 - [Solidity](https://github.com/ethereum/solidity) - Solidity is statically typed, contract-oriented, high-level language for implementing smart contracts on the Ethereum platform.
