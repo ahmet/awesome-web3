@@ -391,6 +391,7 @@
 ## AI & LLM & MCP
 
 - [0xArchive](https://docs.0xarchive.io/mcp-server) - Hosted read-only current and historical market data for Hyperliquid and Lighter.
+- [BlazePhoenix MCP](https://blazephoenix.xyz/developers) - Read-only MCP server and TypeScript SDK for an on-chain DEX aggregator: quotes from an on-chain Quoter as a free eth_call on your own RPC, verified unsigned swap calldata; Base, Ethereum, Optimism, Arbitrum and Robinhood Chain. ([GitHub](https://github.com/blazephoenixxyz-crypto/blazephoenix-mcp))
 - [Bluwhale](https://www.bluwhale.com/developers) - Web3 intelligence layer for applications and AI agents, with documentation on knowledge graphs and user embeddings.
 - [ARKOSCOPE Verified Sources](https://github.com/arkoscope/awesome-crypto-verified-sources) - Dated crypto source registry with JSON, five-language pages and a local read-only MCP server.
 - [dRPC Agent Skills](https://github.com/drpcorg/drpc-agent-skills) - Read-only on-chain data for AI agents via DRPC's node network. Covers all major EVM networks and Solana. Free API key at drpc.org.
