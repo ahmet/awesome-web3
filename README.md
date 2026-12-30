@@ -244,6 +244,7 @@
 
 ### Rust
 
+- [Blazar Bot Chain](https://github.com/cannergtfo-commits/blazar-bot-chain) - Open-source (MIT) post-quantum proof-of-work layer-1 in Rust for AI agents, bots and games, with ML-DSA-65 (FIPS 204) signatures, SHA3-256 hashing, ProgPoW 0.9.4 mining, WASM smart contracts, and an MCP server plus AGENTS.md and llms.txt for agents. Beta · AI security-reviewed, not independently audited.
 - [Reth](https://github.com/paradigmxyz/reth) - Modular, contributor-friendly and blazing-fast implementation of the Ethereum protocol, in Rust.
 - [OpenEthereum](https://github.com/openethereum/openethereum) - The fast, light, and robust client for the Ethereum mainnet.
 - [RustChain](https://rustchain.org) - Proof-of-Antiquity blockchain that rewards mining on vintage hardware (PowerPC G4, Pentium 4) with RTC tokens. Features 6-point hardware fingerprinting, Ergo chain anchoring, and an on-chain AI agent economy. ([source code](https://github.com/Scottcjn/rustchain))
