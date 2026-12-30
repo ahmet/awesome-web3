@@ -338,6 +338,7 @@
 - [Sweepbase](https://sweepbase.net/dataset) - Open dataset of 140+ crypto debit and credit cards with fees, FX markup, cashback, custody model and regional availability. CSV and JSON under CC BY 4.0.
 - [Telegram Gift Floors](https://github.com/w3radar/telegram-gift-floors) - Daily floor prices and recent-sales counts for Telegram collectible gift (TON NFT) collections on Fragment, as CSV and JSON. Data is CC-BY-4.0.
 - [Chain.Love](https://www.chain.love/) - Open-source dataset of Web3 infrastructure providers, including RPCs, indexers, wallets and explorers, for cross-network service discovery.
+- [web3coverage open data](https://github.com/web3coverage/web3-open-data) - CSV and JSON datasets (CC BY 4.0): Web3 job openings by month, Korean exchange listings, airdrops and crypto exchange licence registries.
 
 ### Risk Management
 
