@@ -338,6 +338,7 @@
 - [Sweepbase](https://sweepbase.net/dataset) - Open dataset of 140+ crypto debit and credit cards with fees, FX markup, cashback, custody model and regional availability. CSV and JSON under CC BY 4.0.
 - [Telegram Gift Floors](https://github.com/w3radar/telegram-gift-floors) - Daily floor prices and recent-sales counts for Telegram collectible gift (TON NFT) collections on Fragment, as CSV and JSON. Data is CC-BY-4.0.
 - [Chain.Love](https://www.chain.love/) - Open-source dataset of Web3 infrastructure providers, including RPCs, indexers, wallets and explorers, for cross-network service discovery.
+- [Wallet Lifecycle Registry](https://wlr.badjoke-lab.com/) - Evidence-based registry of 111 cryptocurrency wallet makers and 167 products, tracking lifecycle changes, security incidents and support status. No rankings.
 
 ### Risk Management
 
