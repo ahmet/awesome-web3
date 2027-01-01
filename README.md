@@ -588,6 +588,7 @@
 - [JobsInCrypto](https://jobsincrypto.net) - Crypto jobs with no ghost jobs or fake recruiters: Verified roles from verified companies and Checked roles from 540+ companies' own career pages. Every candidate and company is reviewed by a person.
 - [SailOnChain](https://sailonchain.com) - Crypto & Web3 job board with 1,400+ positions, salary intelligence, and global remote roles from ~2,000 blockchain companies.
 - [Deep Blue Alpha](https://deepbluealpha.io) - Real-time Ethereum whale intelligence platform tracking 25,000+ wallets with DEX swap detection, sentiment scoring, and per-token flow analytics for 200+ ERC-20 tokens.
+- [Otter Ledger](https://otter-books-app.apps.grok.bot) - Local-first multi-chain USDC/USDT invoice reconciliation and bookkeeping web app/PWA for freelancers across Base, Ethereum, Arbitrum, Optimism, Polygon, and Solana (ledger data stored locally in browser IndexedDB; on-chain sync and FX lookups use third-party RPC/price APIs; exports PDF, QBO/Xero CSV, Excel, and Tax ZIP; Free Demo + 3 invoices, Pro lifetime 5.99 USDC on Base).
 - [QuantumPools](https://quantumpools.io) - Independent LP bookkeeping and metrics for original deposits, fees, impermanent loss, and cover value across Solana and EVM.
 
 ## Contribute
