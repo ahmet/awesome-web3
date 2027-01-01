@@ -106,6 +106,7 @@
 
 - [Solidity by Example](https://solidity-by-example.org) - Basic examples on Solidity.
 - [Yul By Example](https://github.com/Perelyn-sama/yul_by_example) - Basic examples on Yul.
+- [ChronoRaid Arena](https://github.com/chronoslabdev/chronoraidarena) - Open-source dual-chain Solidity 0.8.24 boss raid vault, EIP-712 voucher escrow, and zero-dependency Node.js 22 game engine with 10,000-run Foundry invariant fuzzing.
 
 ### Development Environment
 
